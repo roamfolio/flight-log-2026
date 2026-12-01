@@ -24,5 +24,7 @@ window.FLIGHT_LOG = {
   },
   flights: [
     { d: "2027-01-04", from: "SEA", to: "SFO", air: "Delta", no: "DL 1412", t: "9:45 AM → 12:05 PM" },
+    { d: "2027-02-27", from: "SJC", to: "SEA", air: "Southwest", no: "WN 1077", t: "7:30 PM → 9:45 PM" },
+    { d: "2027-03-08", from: "SEA", to: "SFO", air: "United", no: "UA 1372", t: "9:00 AM → 11:20 AM" },
   ],
 };
